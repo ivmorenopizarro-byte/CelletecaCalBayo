@@ -1,12 +1,12 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="ca">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description"
-        content="Celleteca Cal Bayó - Restaurante íntimo en La Ràpita (Alt Penedès). Gastronomía tradicional catalana con toques creativos.">
-    <title>Celleteca Cal Bayó | Restaurante en La Ràpita</title>
+        content="Celleteca Cal Bayó - Restaurant íntim a La Ràpita (Alt Penedès). Gastronomia tradicional catalana amb tocs creatius.">
+    <title>Celleteca Cal Bayó | Restaurant a La Ràpita</title>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -24,12 +24,12 @@
             <a href="#" class="logo">Cal Bayó<span>.</span></a>
             <nav class="nav-menu">
                 <ul>
-                    <li><a href="#experiencia">La Experiencia</a></li>
-                    <li><a href="#menu">Nuestra Carta</a></li>
-                    <li><a href="#reservas">Reservas</a></li>
+                    <li><a href="#experiencia">L'Experiència</a></li>
+                    <li><a href="#menu">La Nostra Carta</a></li>
+                    <li><a href="#reservas">Reserves</a></li>
                 </ul>
             </nav>
-            <button class="menu-toggle" aria-label="Abrir menú">
+            <button class="menu-toggle" aria-label="Obrir menú">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -48,26 +48,25 @@
             <div class="container hero-content">
                 <span class="subtitle slide-up">La Ràpita, Alt Penedès</span>
                 <h1 class="slide-up delay-1">Celleteca<br>Cal Bayó</h1>
-                <p class="slide-up delay-2">Un refugio íntimo donde la gastronomía tradicional se encuentra con la
-                    vanguardia.</p>
-                <a href="#reservas" class="btn btn-primary slide-up delay-3">Reservar Mesa</a>
+                <p class="slide-up delay-2">Un refugi íntim on la gastronomia tradicional es troba amb l'avantguarda.</p>
+                <a href="#reservas" class="btn btn-primary slide-up delay-3">Reservar Taula</a>
             </div>
         </section>
 
         <section id="experiencia" class="section about fade-in">
             <div class="container grid-2">
                 <div class="about-text">
-                    <span class="section-badge">Sobre Nosotros</span>
-                    <h2>Como estar en casa, pero mejor.</h2>
-                    <p>En el corazón de La Ràpita, David y Mercè han creado más que un restaurante: un santuario para
-                        los amantes de la buena mesa. <strong>Celleteca Cal Bayó</strong> es un espacio íntimo y
-                        acogedor, pensado para ofrecer un trato cálido y absolutamente personalizado.</p>
-                    <p>Nuestra filosofía se basa en el respeto por el producto local y de temporada, elevando la cocina
-                        tradicional catalana con toques creativos inesperados.</p>
+                    <span class="section-badge">Sobre Nosaltres</span>
+                    <h2>Com estar a casa, però millor.</h2>
+                    <p>Al cor de La Ràpita, el David i la Mercè han creat més que un restaurant: un santuari per a
+                        els amants de la bona taula. <strong>Celleteca Cal Bayó</strong> és un espai íntim i
+                        acollidor, pensat per oferir un tracte càlid i absolutament personalitzat.</p>
+                    <p>La nostra filosofia es basa en el respecte pel producte local i de temporada, elevant la cuina
+                        tradicional catalana amb tocs creatius inesperats.</p>
                 </div>
                 <div class="about-image glass-panel">
                     <img src="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop"
-                        alt="Detalle de vino de la bodega">
+                        alt="Detall de vi del celler">
                 </div>
             </div>
         </section>
@@ -75,53 +74,136 @@
         <section id="menu" class="section menu fade-in">
             <div class="container">
                 <div class="section-header center">
-                    <span class="section-badge">Degustación</span>
-                    <h2>Nuestros Platos Estrella</h2>
-                    <p>Una muestra de nuestra creatividad culinaria, disponible exclusivamente los fines de semana.</p>
+                    <span class="section-badge">La Nostra Carta</span>
+                    <h2>El Menú</h2>
+                    <p>El servei mínim per persona és un primer plat i un segon plat.</p>
+                </div>
+
+                <div class="menu-tabs">
+                    <button class="tab-btn active" data-target="primers">1ers Plats</button>
+                    <button class="tab-btn" data-target="segons">2ons Plats</button>
+                    <button class="tab-btn" data-target="postres">Postres</button>
                 </div>
 
                 <div class="menu-list-wrapper glass-panel">
-                    <div class="menu-category">
-                        <h3 class="category-title">Selección Destacada</h3>
-
+                    
+                    <!-- PRIMEROS PLATOS -->
+                    <div class="menu-category tab-content active" id="primers">
                         <div class="menu-item-row">
                             <div class="menu-item-header">
                                 <h4 class="menu-item-name">Mono-cicle</h4>
                             </div>
-                            <p class="menu-item-desc">Yema de huevo crujiente sobre cama de patata, trufa negra y jamón
-                                ibérico Joselito.</p>
+                            <p class="menu-item-desc">Cruixent de rovell d'ou sobre un llit de patata amb tòfona i pernil ibèric Joselito.</p>
                         </div>
-
                         <div class="menu-item-row">
                             <div class="menu-item-header">
-                                <h4 class="menu-item-name">Magret de l'Ànec de la Passió</h4>
+                                <h4 class="menu-item-name">Caneló de rostit</h4>
                             </div>
-                            <p class="menu-item-desc">Cocinado a baja temperatura con una vibrante salsa de fruta de la
-                                pasión y manzana.</p>
+                            <p class="menu-item-desc">Caneló cruixent de rostit amb beixamel de ceps.</p>
                         </div>
-
                         <div class="menu-item-row">
                             <div class="menu-item-header">
-                                <h4 class="menu-item-name">Steak Tartar sobre Tuétano</h4>
+                                <h4 class="menu-item-name">Petxina de pelegrí</h4>
                             </div>
-                            <p class="menu-item-desc">Elaborado al momento, servido sobre tuétano asado con un
-                                sorprendente helado de mostaza.</p>
+                            <p class="menu-item-desc">Petxina de pelegrí (vieira) al forn amb melmelada de llimona i poma.</p>
                         </div>
-
                         <div class="menu-item-row">
                             <div class="menu-item-header">
-                                <h4 class="menu-item-name">Canelón "Cal Bayó"</h4>
+                                <h4 class="menu-item-name">Figa foie</h4>
                             </div>
-                            <p class="menu-item-desc">Rustido tradicional de la abuela, con bechamel trufada y jugo de
-                                carne reducido.</p>
+                            <p class="menu-item-desc">Figa amb foie i vel de mistela amb ametlla de ruca i encenalls de formatge d'ovella curat.</p>
                         </div>
-
                         <div class="menu-item-row">
                             <div class="menu-item-header">
-                                <h4 class="menu-item-name">Texturas de Chocolate</h4>
+                                <h4 class="menu-item-name">Coca amb Pera i sardina fumada</h4>
                             </div>
-                            <p class="menu-item-desc">Cremoso de cacao 70%, tierra crujiente, helado de haba tonka y
-                                aceite de oliva virgen extra.</p>
+                            <p class="menu-item-desc">Coca amb herbes i pera laminada al forn, sardina fumada i burrata affumicata.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Flors d'estiu</h4>
+                            </div>
+                            <p class="menu-item-desc">Flors de carbassó farcides de brandada de bacallà amb perfum de farigola i alloli de cítrics.</p>
+                        </div>
+                    </div>
+
+                    <!-- SEGUNDOS PLATOS -->
+                    <div class="menu-category tab-content" id="segons">
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Muts i a la gàvia</h4>
+                            </div>
+                            <p class="menu-item-desc">Suprema de bacallà i crestes de gall amb la seva glaça de ceba rostida i raïm moscatell.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Magret d'Ànec de la passió</h4>
+                            </div>
+                            <p class="menu-item-desc">Magret d'ànec cuit a baixa temperatura amb un toc de fum amb panadera de patata, poma àcida i salsa de fruita de la passió.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Terrina de peus de ministre</h4>
+                            </div>
+                            <p class="menu-item-desc">Peus de porc desossats, farcits de ceps amb oporto, vi ranci i carpaccio de llagostí.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Senyoret Roger</h4>
+                            </div>
+                            <p class="menu-item-desc">Roger/Moll de roca cuit a baixa temperatura desespinat (sense espines) sobre emulsió de patata amb suquet de roger i gamba.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Steak tartar amb moll d'os</h4>
+                            </div>
+                            <p class="menu-item-desc">Steak tartar de vedella macerat amb soja i gingebre sobre moll d'os i gelat de mostassa.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Pollastre de pagès escabetxat amb arròs salvatge</h4>
+                            </div>
+                            <p class="menu-item-desc">Pollastre de pagès escabetxat amb arròs salvatge.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Salmó marinat amb herbes i meló</h4>
+                            </div>
+                            <p class="menu-item-desc">Salmó marinat a les herbes, meló osmotitzat amb oporto, a la planxa i vinagreta d'encurtits.</p>
+                        </div>
+                    </div>
+
+                    <!-- POSTRES -->
+                    <div class="menu-category tab-content" id="postres">
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Festa de Pijames</h4>
+                            </div>
+                            <p class="menu-item-desc">Pinya rostida i pinya a la planxa, amb gelat de coco, i chantilly de mascarpone.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Terrina de crema de llima i gelatina de figa</h4>
+                            </div>
+                            <p class="menu-item-desc">Terrina de crema llima farcida amb crema i gelatina de figa.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Tiramisú a l'estil Celleteca</h4>
+                            </div>
+                            <p class="menu-item-desc">Escuma de mascarpone al punt de "Baileys" amb terra de melindros i cafè.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Meló Osmotitzat amb rom i menta</h4>
+                            </div>
+                            <p class="menu-item-desc">Meló osmotitzat amb rom i menta.</p>
+                        </div>
+                        <div class="menu-item-row">
+                            <div class="menu-item-header">
+                                <h4 class="menu-item-name">Pa amb xocolata i gelat d'oli d'oliva</h4>
+                            </div>
+                            <p class="menu-item-desc">Pa de vi amb encenalls de xocolata amb una quenelle de gelat d'oli d'oliva, sal maldon i banyat amb xocolata calenta.</p>
                         </div>
                     </div>
                 </div>
@@ -131,29 +213,29 @@
         <section id="testimonios" class="section testimonials fade-in">
             <div class="container">
                 <div class="section-header center">
-                    <span class="section-badge">Opiniones</span>
-                    <h2>Lo que dicen nuestros comensales</h2>
-                    <p>Con una valoración de excelencia (9.8/10 en TheFork), nos enorgullece crear momentos
-                        inolvidables.</p>
+                    <span class="section-badge">Opinions</span>
+                    <h2>El que diuen els nostres comensals</h2>
+                    <p>Amb una valoració d'excel·lència (9.8/10 a TheFork), ens enorgulleix crear moments
+                        inoblidables.</p>
                 </div>
 
                 <div class="testimonials-grid">
                     <div class="testimonial-card glass-panel">
                         <div class="quote-icon">"</div>
-                        <p class="testimonial-text">Es como ir a comer a casa de unos amigos que cocinan increíble.
-                            David y Mercè te hacen sentir cuidado en cada detalle. Un auténtico refugio gastronómico.
+                        <p class="testimonial-text">És com anar a dinar a casa d'uns amics que cuinen increïble.
+                            El David i la Mercè et fan sentir cuidat en cada detall. Un autèntic refugi gastronòmic.
                         </p>
                         <div class="testimonial-author">
                             <h5>María S.</h5>
-                            <span>Reseña Verificada</span>
+                            <span>Ressenya Verificada</span>
                         </div>
                     </div>
 
                     <div class="testimonial-card glass-panel">
                         <div class="quote-icon">"</div>
-                        <p class="testimonial-text">El ambiente íntimo y la comida es para recordar. El magret de pato
-                            con fruta de la pasión es espectacular, y el restaurante tiene la esencia pura de una bodega
-                            tradicional catalana.</p>
+                        <p class="testimonial-text">L'ambient íntim i el menjar és per recordar. El magret d'ànec
+                            amb fruita de la passió és espectacular, i el restaurant té l'essència pura d'un celler
+                            tradicional català.</p>
                         <div class="testimonial-author">
                             <h5>Albert G.</h5>
                             <span>TheFork (9.9/10)</span>
@@ -166,20 +248,20 @@
         <section id="reservas" class="section reservations fade-in">
             <div class="container grid-2">
                 <div class="reservation-info glass-panel">
-                    <h2>Haz tu reserva</h2>
-                    <p>Dado nuestro aforo íntimo y exclusivo, recomendamos formalizar tu reserva con antelación.</p>
+                    <h2>Fes la teva reserva</h2>
+                    <p>Donat el nostre aforament íntim i exclusiu, recomanem formalitzar la teva reserva amb antelació.</p>
 
                     <div class="info-blocks">
                         <div class="info-block">
-                            <h4>Horario</h4>
-                            <p>Viernes noche<br>Sábado comida y cena<br>Domingo comida</p>
+                            <h4>Horari</h4>
+                            <p>Divendres nit<br>Dissabte dinar i sopar<br>Diumenge dinar</p>
                         </div>
                         <div class="info-block">
-                            <h4>Ubicación</h4>
+                            <h4>Ubicació</h4>
                             <p>Carrer Major, La Ràpita<br>Alt Penedès, Barcelona</p>
                         </div>
                         <div class="info-block">
-                            <h4>Contacto</h4>
+                            <h4>Contacte</h4>
                             <p>+34 611 70 33 07<br>La Ràpita, Alt Penedès</p>
                         </div>
                     </div>
@@ -194,11 +276,11 @@
                         </svg>
                         TheFork
                     </div>
-                    <h3>Reserva al Instante</h3>
-                    <p>Gestionamos todas nuestras reservas a través de TheFork para ofrecerte confirmación inmediata,
-                        seguridad y la mejor experiencia.</p>
+                    <h3>Reserva a l'Instant</h3>
+                    <p>Gestionem totes les nostres reserves a través de TheFork per oferir-te confirmació immediata,
+                        seguretat i la millor experiència.</p>
                     <a href="https://www.thefork.es/restaurante/celleteca-cal-bayo-r807607" target="_blank"
-                        rel="noopener noreferrer" class="btn btn-thefork">Reservar en TheFork</a>
+                        rel="noopener noreferrer" class="btn btn-thefork">Reservar a TheFork</a>
                 </div>
             </div>
         </section>
@@ -208,7 +290,7 @@
         <div class="container footer-content">
             <div class="footer-logo">
                 <h3>Celleteca Cal Bayó</h3>
-                <p>Gastronomía de proximidad.</p>
+                <p>Gastronomia de proximitat.</p>
             </div>
             <div class="footer-social">
                 <a href="https://www.instagram.com/celleteca_cal_bayo/" target="_blank" rel="noopener noreferrer">Instagram</a>
@@ -217,7 +299,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            <p>&copy; 2026 Celleteca Cal Bayó. Todos los derechos reservados.</p>
+            <p>&copy; 2026 Celleteca Cal Bayó. Tots els drets reservats.</p>
         </div>
     </footer>
 
